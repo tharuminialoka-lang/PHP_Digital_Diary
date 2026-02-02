@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1440">
+<defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#f5f1ed;stop-opacity:1"/>
+        <stop offset="40%" style="stop-color:#f0e8df;stop-opacity:1"/>
+        <stop offset="100%" style="stop-color:#e8dfd7;stop-opacity:1"/>
+    </linearGradient>
+    <filter id="blur">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="5"/>
+    </filter>
+    <filter id="softBlur">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="3"/>
+    </filter>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" style="stop-color:#f9e8c1;stop-opacity:0.3"/>
+        <stop offset="100%" style="stop-color:#f9e8c1;stop-opacity:0"/>
+    </radialGradient>
+</defs>
+
+<!-- Main background gradient -->
+<rect width="1920" height="1440" fill="url(#skyGrad)"/>
+
+<!-- Distant mountains (very subtle) -->
+<g opacity="0.04" filter="url(#blur)">
+    <ellipse cx="960" cy="1100" rx="800" ry="400" fill="#8b6f47"/>
+</g>
+
+<!-- Soft decorative circles for calm effect -->
+<g opacity="0.08" filter="url(#softBlur)">
+    <circle cx="200" cy="300" r="250" fill="#8b6f47"/>
+    <circle cx="1700" cy="1000" r="300" fill="#a0826d"/>
+    <circle cx="1300" cy="500" r="180" fill="#9b8b6f"/>
+    <circle cx="400" cy="1100" r="220" fill="#c9a876"/>
+    <circle cx="1500" cy="200" r="150" fill="#dfd4cc"/>
+</g>
+
+<!-- Gentle wave pattern at bottom -->
+<g opacity="0.15">
+    <path d="M0 1200 Q480 1050 960 1150 T1920 1100 L1920 1440 L0 1440 Z" fill="#dfd4cc" opacity="0.35"/>
+    <path d="M0 1280 Q480 1180 960 1250 T1920 1220 L1920 1440 L0 1440 Z" fill="#e8ddf7" opacity="0.25"/>
+</g>
+
+<!-- Subtle texture overlay -->
+<g opacity="0.02">
+    <rect width="1920" height="1440" fill="#3e3633"/>
+</g>
+
+<!-- Decorative leaf/nature elements -->
+<g opacity="0.06">
+    <!-- Left side leaves -->
+    <path d="M 150 400 Q 200 380 220 450" stroke="#9b8b6f" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 100 550 Q 140 530 160 610" stroke="#a0826d" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 180 800 Q 220 790 240 860" stroke="#8b6f47" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    
+    <!-- Right side leaves -->
+    <path d="M 1770 350 Q 1820 370 1800 440" stroke="#9b8b6f" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 1820 650 Q 1780 670 1760 740" stroke="#a0826d" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 1740 950 Q 1700 960 1680 1020" stroke="#8b6f47" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</g>
+
+<!-- Soft sun glow in top right -->
+<circle cx="1700" cy="250" r="200" fill="url(#sunGlow)"/>
+
+</svg>
